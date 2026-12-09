@@ -24,4 +24,4 @@ I also develop computational tools for practical design and woodworking problems
 
 ### Further information
 
-[Personal website](https://andrespinarsole.wordpress.com/) · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-pinar-sol%C3%A9-549371355) · [ORCID](https://orcid.org/0000-0002-0880-8069)
+[Personal website](https://andrespinarsole.wordpress.com/) · [LinkedIn](https://www.linkedin.com/in/andrespinarsole) · [ORCID](https://orcid.org/0000-0002-0880-8069)
