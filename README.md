@@ -1,16 +1,27 @@
-## Hi there 👋
+# Andrés Pinar Solé, PhD
 
-<!--
-**APinarSole/APinarSole** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Experimental physicist and postdoctoral researcher at the Center for Quantum Nanoscience in Seoul.
 
-Here are some ideas to get you started:
+My work combines atomic-scale quantum experiments, scientific programming, numerical modelling and experimental data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Research and technical interests
+
+- Quantum physics and single-atom magnetism
+- Computational physics and numerical modelling
+- Python and scientific data analysis
+- Scientific instrumentation and visualization
+- Applied mathematics and practical engineering
+
+### Selected computational projects
+
+| Project | Description |
+|---|---|
+| [Heisenberg Spin Hamiltonian](https://github.com/APinarSole/Heisenberg-spin-hamiltonian) | Numerical simulation of interacting quantum spin systems. |
+| [STM/AFM Data Analysis](https://github.com/APinarSole/Nanonis-STM-AFM-images-spectroscopies) | Processing and visualization of experimental microscopy and spectroscopy data. |
+| [Electrostatic Simulation](https://github.com/APinarSole/Finite-Element-Capacitor-point-charge) | Numerical modelling of electrostatic potentials and electric fields. |
+
+I also develop computational tools for practical design and woodworking problems.
+
+### Further information
+
+[Personal website](https://andrespinarsole.wordpress.com/) · [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-pinar-sol%C3%A9-549371355) · [ORCID](https://orcid.org/0000-0002-0880-8069)
