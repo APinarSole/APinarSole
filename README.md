@@ -16,6 +16,7 @@ My work combines atomic-scale quantum experiments, scientific programming, numer
 
 | Project | Description |
 |---|---|
+|[nc-AFM simulator](https://github.com/APinarSole/nc-afm-simulator)| Molecular imaging and flexible probe particle simulations. |
 | [Heisenberg Spin Hamiltonian](https://github.com/APinarSole/Heisenberg-spin-hamiltonian) | Numerical simulation of interacting quantum spin systems. |
 | [STM/AFM Data Analysis](https://github.com/APinarSole/Nanonis-STM-AFM-images-spectroscopies) | Processing and visualization of experimental microscopy and spectroscopy data. |
 | [Electrostatic Simulation](https://github.com/APinarSole/Finite-Element-Capacitor-point-charge) | Numerical modelling of electrostatic potentials and electric fields. |
